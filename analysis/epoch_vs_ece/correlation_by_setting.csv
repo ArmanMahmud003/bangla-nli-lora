@@ -1,0 +1,9 @@
+eval,fraction,n,pearson_r
+xnli_to_xnli,0.01,5,0.870
+xnli_to_xnli,0.05,5,0.994
+xnli_to_xnli,0.1,5,0.975
+xnli_to_bnli,0.01,5,0.845
+xnli_to_bnli,0.05,5,0.991
+xnli_to_bnli,0.1,5,0.956
+bnli_to_bnli,1.0,5,0.954
+bnli_to_xnli,1.0,5,0.931

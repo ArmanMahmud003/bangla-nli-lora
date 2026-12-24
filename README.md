@@ -259,6 +259,7 @@ src/
 notebooks/              Colab training notebooks
 analysis/
   ece_after_t/          ECE after temperature scaling, premise-grouped folds, sets A/B (final)
+  epoch_vs_ece/         ECE against the epoch of the kept checkpoint (descriptive, Node.js script)
   robustness_v2.ipynb   earlier two-method calibration CIs (superseded)
 results/                run manifests, per-epoch curves, test logits, analysis outputs
 figures/                v2_*.png final; dev_curves.png and f1_and_ece.png superseded
